@@ -1,0 +1,11 @@
+__pycache__/
+
+# the finished videos, the recordings and the voice model, which the scripts make or download again
+/out
+/kokoro
+*.wav
+*.mp4
+
+# written by the promo clip's plan.py
+/promo/lifelib_promo/holds.json
+/promo/lifelib_promo/starts.json

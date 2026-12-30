@@ -1,0 +1,7 @@
+title = "Variable Annuity"
+model = "uslib/products/variable_annuity/VA_US_S"
+notes = """
+VA_US_S is spoken as “V A, U S S”. The benefit bases of the two guarantees (GLWB and GMDB) are called the “income base” and the “death base”.
+
+The contracts on screen are model points 1, 3 (the falling market) and 4 (the excess withdrawal). The 400 random markets are not in uslib: `data.py` adds random swings to the return path of model point 1, in memory only, with a volatility of 16% a year for the equity fund and 5% for the bond fund, and leaves the average compound growth of each fund as it is. They show how the guarantee behaves; they do not value it. The bumpy market in the income base and death guarantee scenes is one of them (seed 165). The market lines in the opening and product scenes are illustrations.
+"""

@@ -1,0 +1,58 @@
+[
+ [
+  "title",
+  "This is the story of lifelib: open-source actuarial models in Python, from the very first release to today."
+ ],
+ [
+  "simplelife",
+  "On January first, 2018, the very first version of lifelib went live, with a single model called simple life."
+ ],
+ [
+  "ifrs",
+  "That spring, nested projections and an IFRS17 simulation followed."
+ ],
+ [
+  "solvency",
+  "2019 brought Solvency Two capital, and Smith-Wilson yield curves."
+ ],
+ [
+  "fast",
+  "Then the models themselves were rebuilt. Simpler to read, and with fast life, much quicker to run."
+ ],
+ [
+  "basic",
+  "In July 2021 came a fresh start. Basic life: monthly, simple, and running thousands of policies at once."
+ ],
+ [
+  "savings",
+  "Savings products came next, with guarantees valued by Monte Carlo simulation."
+ ],
+ [
+  "four",
+  "In 2022, four new libraries arrived in six months: assets, economic scenarios, cluster analysis, and yield curves."
+ ],
+ [
+  "export",
+  "2023 added an IFRS17 calculation engine, and models that export as standalone Python packages."
+ ],
+ [
+  "applied",
+  "In 2024, applied life brought it all together in one comprehensive model, and in 2025, a model built to be compiled."
+ ],
+ [
+  "annual",
+  "Then came 2026. First, annual life: a new annual model that replaces simple life and the old libraries built on it."
+ ],
+ [
+  "world",
+  "And then, with development accelerated by AI, lifelib went around the world in just eight weeks: the United States, the United Kingdom, Japan, France, Korea, and Germany."
+ ],
+ [
+  "recap",
+  "One library became twenty-one. One model became more than a hundred and twenty. All of it open source."
+ ],
+ [
+  "end",
+  "Thank you to everyone who has been part of it. Here's to the next chapter."
+ ]
+]

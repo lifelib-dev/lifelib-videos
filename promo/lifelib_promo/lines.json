@@ -1,0 +1,7 @@
+[[0.3, "This is lifelib. Actuarial models in Python. Free and open source."],
+ [5.0, "Still running life models in spreadsheets? Hidden errors, painful version control, and no automated testing."],
+ [11.0, "With lifelib, a working actuarial model is just a few lines of Python away. Install it, copy a library, and run."],
+ [19.0, "Project cashflows month by month: premiums, claims, expenses, and net cashflow."],
+ [25.0, "Choose from a growing collection of models: life and savings, assets, IFRS 17, economic scenarios, and reference products from around the world."],
+ [32.0, "It works with pandas, NumPy and SciPy, and brings version control and testing to your models. Built on modelx."],
+ [38.6, "lifelib. Pip install lifelib, or visit lifelib dot I O."]]
