@@ -1,0 +1,10 @@
+title = "Universal Life"
+model = "uslib/products/universal_life/UL_US_S"
+notes = """
+UL_US_S is spoken as “U L, U S S”.
+
+The policies on screen are model points 1 and 2.
+"""
+
+[say]
+UL_US_S = "jˌuːˈɛl jˌuːˈɛs ˈɛs"

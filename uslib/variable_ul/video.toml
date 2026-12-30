@@ -1,0 +1,7 @@
+title = "Variable Universal Life"
+model = "uslib/products/variable_ul/VUL_US_S"
+notes = """
+VUL_US_S is spoken as “V U L, U S S”.
+
+The policies on screen are model points 2 and 3. In the three-markets scene the 6% case is model point 2 as shipped; the 4% and 2% return paths are not in uslib and are added by `data.py` in a temporary copy. The market lines in the opening, product, subaccount and death benefit scenes are illustrations.
+"""

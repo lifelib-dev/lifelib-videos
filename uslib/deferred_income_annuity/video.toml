@@ -1,0 +1,10 @@
+title = "Deferred Income Annuity"
+model = "uslib/products/deferred_income_annuity/DIA_US_S"
+notes = """
+DIA_US_S is spoken as “D I A, U S S”.
+
+The contract on screen is model point 1 throughout, with model point 4 for the contract without a death benefit, and model points 3 and 13 for the change of start date. Points 3 and 13 compute their pricing factors from the mortality table, so their income starts from $44,107 a year, not from the $44,260 of point 1.
+"""
+
+[say]
+DIA_US_S = "dˌiːˌaɪˈeɪ jˌuːˈɛs ˈɛs"

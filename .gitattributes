@@ -1,0 +1,4 @@
+* text=auto
+
+# Model results, about a megabyte on a single line: nothing to read in a diff.
+data.json -diff linguist-generated

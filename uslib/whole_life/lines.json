@@ -1,0 +1,16 @@
+[
+["title","Whole life is life insurance that lasts a lifetime, for a premium that never changes. Here is how it works, and how lifelib models it."],
+["product","On the day the policy starts, three things are set for good: the premium, the death benefit, and a cash value for every year ahead. The insurer can't change any of them."],
+["level","The risk of dying climbs with age, but the premium stays put. So in the early years, the owner pays more than the risk costs. The extra is set aside for later, when the premium alone won't cover it."],
+["value","The owner's share of that money is the cash value. It sits inside the death benefit, and grows every year, until at age one hundred, the two are equal. An owner who leaves can take it along. One who stays can borrow against it."],
+["dividend","These guarantees are built on caution. This design assumes four percent interest, and a conservative mortality table. When things turn out better, the insurer shares the difference, as a dividend. It comes from three places: interest, mortality, and expenses. And it is never guaranteed."],
+["options","The owner can take the dividend in cash, use it to lower the next premium, or leave it to earn interest. But by default, it buys paid-up additions: small blocks of extra whole life insurance, each paid for just once. They raise the death benefit, and carry a cash value of their own."],
+["model","Now, the model. WholeLife_US_S is built with modelx, and it has two spaces. Data reads six input files, once. Projection takes a policy number, and projects that policy, month by month."],
+["year","The contract runs on years, but the model runs on months. Take the tenth year. The premium arrives at the start. Every month, a few policies end, by death or surrender, and the cash value moves a twelfth of the way to its next guaranteed amount. Then comes the anniversary, and with it, the dividend."],
+["anniv","Interest above the guarantee is worth two hundred and sixteen dollars. Lower mortality adds eighty-five, and lower expenses, twenty-five. That makes a dividend of three hundred and twenty-six dollars. At age fifty-five, forty-two cents buys a dollar of paid-up insurance. So the dividend adds seven hundred and seventy-seven dollars to the death benefit, for life."],
+["repeat","The next year starts from there. And so it goes, for six hundred and sixty months, up to age one hundred. That is where the cash value meets the death benefit, and the model pays the policy out."],
+["pair","Now run two policies side by side. Same person, same dividends, different choice. In one, the dividends buy additions, and by age eighty-five, the death benefit has grown by half. In the other, they lower the premium, until at eighty-three, there is nothing left to pay."],
+["switch","Additions can earn dividends of their own, too. The model leaves that off by default, but one setting turns it on. By age one hundred, it makes the additions sixty percent larger."],
+["cash","Last, every amount is weighted by the chance that the policy is still in force, after deaths and surrenders. Out come the insurer's cash flows: premiums in, and claims, surrenders, and expenses out. And whoever reaches one hundred is paid in full."],
+["end","Whole life, opened up. You'll find the model, its specification, and its sources in uslib, part of lifelib."]
+]

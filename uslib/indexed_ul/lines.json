@@ -1,0 +1,16 @@
+[
+["title","Indexed universal life links a life insurance account to the stock market, without investing it there. Here is how it works, and how lifelib models it."],
+["base","It starts as universal life. Flexible premiums go into an account, charges come out every month, and the account sits behind a death benefit. What changes is the interest. Instead of a rate the insurer declares, it follows a stock index."],
+["credit","The index here is the S&P 500, measured from one point to the next, a year apart. If it rises six percent, the account is credited six. If it rises twelve, a cap stops the credit at ten. And if it falls fifteen, a floor holds the credit at zero."],
+["cap","So the owner gives up the best years, to be spared the worst ones. And the cap can move. The insurer can reset it each time new money goes in, though never below a guaranteed two percent."],
+["floor","But the floor protects the credit, not the account. Charges still come out every month. So in a year when the index falls, the account can shrink."],
+["segments","Money joins the index in segments. Once a month, whatever is waiting in a fixed account is swept into a new segment, with its own starting level, and its own twelve months. When a segment matures, it earns its credit, and rolls into the next one."],
+["rest","The insurance around it is standard universal life: a cost of insurance on the amount at risk, a death benefit that is level or increasing, and a surrender charge that fades away over ten years."],
+["model","Now, the model. IUL_US_S is built with modelx, and it has two spaces. Data reads seven input files, once. Projection takes a policy number, and projects that policy, month by month."],
+["month","Every month runs in the same order. Take the first anniversary. The second premium adds nine thousand, three hundred and ten dollars, after the load. The first segment matures, with a credit of five hundred and nineteen. The death benefit sets the amount at risk. The monthly deduction takes out a hundred and eighteen. And what is left, about seventeen thousand, eight hundred dollars, is swept into a new segment."],
+["repeat","And so it goes for nine hundred and twelve months, up to age one hundred and twenty-one. With a yearly premium, one segment runs at a time. With monthly premiums, the model tracks twelve at once, each with its own start."],
+["pair","Now run two policies side by side. Same person, same premium. One stays in the fixed account, at four and a half percent. The other follows an index that grows a steady six point four percent a year. By age eighty-five, it holds about two thirds more."],
+["path","But a real index is never that steady. In the model, the index is a single formula, so swap in a bumpy path, with the same average growth. The cap trims the good years, the floor catches the bad ones, and the average credit drops to just over five percent. By eighty-five, the account is over a quarter smaller."],
+["cash","Last, every amount is weighted by the chance that the policy is still in force, after deaths and lapses. Out come the insurer's cash flows: premiums in, and claims, surrenders, and expenses out."],
+["end","Indexed universal life, opened up. You'll find the model, its specification, and its sources in uslib, part of lifelib."]
+]

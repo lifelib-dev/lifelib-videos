@@ -1,0 +1,7 @@
+title = "Fixed Deferred Annuity"
+model = "uslib/products/fixed_deferred_annuity/MYGA_US_S"
+notes = """
+MYGA is spoken as one word, “MY-ga”, and MYGA_US_S as “MY-ga, U S S”.
+
+The contracts on screen are model points 1, 2 and 3 as shipped, and model point 2 with market yields held at 5%, at 3.5% and at 2%, which `data.py` adds in a temporary copy.
+"""

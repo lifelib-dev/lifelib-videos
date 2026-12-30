@@ -1,0 +1,11 @@
+title = "Registered Index-Linked Annuity"
+model = "uslib/products/registered_index_linked_annuity/RILA_US_S"
+notes = """
+RILA is spoken as “RYE-la”, RILA_US_S as “RYE-la, U S S”, and the Scholes in Black-Scholes as “shoals”.
+
+The contracts on screen are model points 1 to 6. In the scene with two markets, the index levels at years 0, 3 and 6 are those of the model's scenario file; the months between are a made-up path, with random steps of 16% volatility a year. In the interim value scene, market interest rates rise evenly from 4% to 5% over the first three years, as they do in the scenario file by year 3.
+"""
+
+# "fifteen" is stressed on its second half, so that it is not heard as "fifty"
+[fix]
+"fˈɪftiːn" = "fɪftˈiːn"
