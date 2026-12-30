@@ -38,6 +38,17 @@ what the narrator says. `at("model", "Data reads")`, for example, is the moment 
 so a phrase named in `scenes.py` has to change there too. `python make.py hear uslib/term_life` prints what a speech
 recogniser makes of each line, to catch words that the voice misreads (`pip install faster-whisper`).
 
+## Publish a video
+
+lifelib's documentation plays the videos from `https://videos.lifelib.io`. That is a Cloudflare R2 bucket named
+`lifelib-videos`, and it holds the contents of `out/`: `out/uslib/term_life.mp4` is served as
+`https://videos.lifelib.io/uslib/term_life.mp4`. To replace a video, upload its new MP4 and PNG under the same names. The
+documentation needs no change.
+
+Cloudflare can go on serving the old files for up to two hours. To replace them at once, purge their addresses in the
+Cloudflare dashboard, under Caching > Configuration > Custom Purge > URL. A browser that has already loaded the old video
+can keep it for a few hours more.
+
 ## What is in a video's folder
 
 | File | Purpose |
@@ -56,8 +67,11 @@ commenting.
 voice and its corrections (`voice.py`), and the check of which lifelib the figures come from (`source.py`). A change there
 reaches every video the next time it is built.
 
-To add a video, copy the folder of a similar product and start from its `video.toml` and `lines.json`. The promo clip is
-older than `videokit` and has [its own steps](promo/lifelib_promo/README.md).
+To add a video, copy the folder of a similar product and start from its `video.toml` and `lines.json`. The player on a
+product's page is set up in [lifelib-products](https://github.com/lifelib-dev/lifelib-products), in
+`tools/gen_scaffolding.py`.
+
+The promo clip is older than `videokit` and has [its own steps](promo/lifelib_promo/README.md).
 
 ## Third-party material
 
