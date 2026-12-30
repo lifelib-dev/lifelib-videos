@@ -5,7 +5,3 @@ FIA_US_S is spoken as “F I A, U S S”.
 
 One contract runs through the whole video: the specification's example, a man of 62 paying $100,000 and taking the income from age 70, on the model's own index path `growth`. No model point has exactly that combination, so `data.py` takes model point 9 and moves its `income_start_age` from 85 to 70; the screen says “Projection[9], income from 70”. The contract that takes 5% too much is the same one with `utilization_intensity` at 1.05, and the contract without the income rider is model point 6 as it is.
 """
-
-# "annuity" as in US English, "uh-NOO-ity"
-[fix]
-"ɐnjˈuːɪɾi" = "ɐnˈuːɪɾi"

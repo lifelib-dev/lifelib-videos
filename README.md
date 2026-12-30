@@ -36,7 +36,7 @@ typed into `scenes.py`, so read both again when the figures change.
 To change the narration, edit `lines.json` and build again: only the lines that changed are recorded. Scenes are timed on
 what the narrator says. `at("model", "Data reads")`, for example, is the moment these words come up in the line `model`,
 so a phrase named in `scenes.py` has to change there too. `python make.py hear uslib/term_life` prints what a speech
-recogniser makes of each line, to catch words that the voice misreads (`pip install faster-whisper`).
+recognizer makes of each line, to catch words that the voice misreads (`pip install faster-whisper`).
 
 ## Publish a video
 
@@ -73,8 +73,8 @@ product's page is set up in [lifelib-products](https://github.com/lifelib-dev/li
 
 The promo clip is older than `videokit` and has [its own steps](promo/lifelib_promo/README.md).
 
-## Third-party material
+## License
 
-The fonts in `videokit/fonts`, Inter and JetBrains Mono, are under the
-[SIL Open Font License](videokit/fonts/OFL.txt). The world map in the lifelib look back is from
+The code is under the [MIT License](LICENSE.txt), like lifelib. The fonts in `videokit/fonts`, Inter and JetBrains Mono,
+are under the [SIL Open Font License](videokit/fonts/OFL.txt). The world map in the lifelib look back is from
 [Natural Earth](https://www.naturalearthdata.com), in the public domain.

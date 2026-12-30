@@ -37,6 +37,7 @@ FIX = {
     "ɪnstˈɔːlmənt ɹᵻfˈʌnd": "ɪnstˈɔːlmənt ɹˈiːfʌnd",  # and after "installment"
     "ɹˈiːlə": "ɹˈaɪlə",  # RILA, "RYE-la"
     "skˈoʊlz": "ʃˈoʊlz",  # Scholes, "shoals"
+    "ɐnˈuːɪtənt": "ɐnjˈuːɪtənt",  # "annuitant", to match "annuity", which is read "uh-NYOO-ity"
 }
 
 MODEL = Path(__file__).parent.parent / "kokoro"
@@ -210,7 +211,7 @@ def record(folder, about):
 
 
 def hear(folder, names=()):
-    """Print each line beside what a speech recogniser hears, to catch words that the voice misreads.
+    """Print each line beside what a speech recognizer hears, to catch words that the voice misreads.
 
     It can't tell apart words that are spelled alike, such as the two readings of "live": for those, read the
     phonemes in voice.json.

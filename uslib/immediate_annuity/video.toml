@@ -5,7 +5,3 @@ SPIA is spoken as a word, “SPEE-uh”, and SPIA_US_S as “SPEE-uh, U S S”.
 
 The contracts on screen are model points 1 to 4 for the two-person contracts, and 8 for the month and the results. The five payout forms are model point 7 with an early death, set up by `data.py` in a temporary copy of the model.
 """
-
-# "annuity" as in US English, "uh-NOO-ity", to match "annuitant"
-[fix]
-"ɐnjˈuːɪɾi" = "ɐnˈuːɪɾi"

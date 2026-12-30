@@ -3,7 +3,7 @@
 python make.py list                       every video, and whether its model has changed since it was made
 python make.py data  VIDEO                run the lifelib model and write its figures to data.json
 python make.py voice VIDEO                record the narration lines that are new or have changed
-python make.py hear  VIDEO [LINE ...]     print what a speech recogniser hears in the recordings
+python make.py hear  VIDEO [LINE ...]     print what a speech recognizer hears in the recordings
 python make.py still VIDEO [SECONDS ...]  draw moments of the video into out/still.png (default: the end of every line)
 python make.py build VIDEO                record, then make the video and its thumbnail in out/, and narration_script.md
 """
