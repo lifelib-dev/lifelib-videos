@@ -95,10 +95,13 @@ class Film:
 
 
 def load(folder, name="scenes"):
-    """import a video's scenes.py or thumb.py"""
+    """import a video's scenes.py or thumb.py. They have the same names in every video, so one video per run."""
     if str(folder) not in sys.path:
         sys.path.insert(0, str(folder))
-    return importlib.import_module(name)
+    m = importlib.import_module(name)
+    if Path(m.__file__).resolve().parent != Path(folder).resolve():
+        raise RuntimeError(f"{m.__file__} is already loaded, and only one video can be loaded per run")
+    return m
 
 
 def still(folder, times, dst):
