@@ -1,0 +1,22 @@
+title = "Occupational Disability"
+model = "delib/products/berufsunfaehigkeit/BU_DE_S"
+notes = """
+BU_DE_S is spoken as “B U, D E S”, and delib as “D E lib”.
+
+The policy on screen is model point 1, a woman with an office job (class 1). delib also ships her in a manual trade (class 4), as point 3. Her prices in the other three classes come from runs that `data.py` makes in a temporary copy of the model. So does the last scene, in which 30% more claims begin while the premium stays as it is.
+
+delib's rates for the start and the end of a claim are stand-ins, and so are the margins with which the premium is worked out.
+
+The thousand policies are drawn one by one so that their numbers follow the model's expected counts. The office worker's day, the claim that begins at 35 and the surgeon are examples.
+
+Facts from outside delib, checked on 1 January 2027: one person in four (German Association of Actuaries, DAV, press slides of 8 July 2021), the state's pension for reduced earning capacity (§ 43 SGB VI), the three months after a recovery (§ 174 VVG), and the rare cases in which the guaranteed maximum can rise (§ 163 VVG).
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"
+
+[fix]
+# the teens are stressed on their second half, so that they are not heard as "fifty" and "eighty"
+"fˈɪftiːn" = "fɪftˈiːn"
+"ˈeɪtiːn" = "eɪtˈiːn"
+"jˈuːs ɪɾ ˌʌp" = "jˈuːz ɪɾ ˌʌp"  # "use it up", the verb
