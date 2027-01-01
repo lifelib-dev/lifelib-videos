@@ -1,0 +1,66 @@
+[
+  [
+    "title",
+    "In Germany, millions of people are building a pension in investment funds, with a unit-linked deferred annuity. Here is how it works, and how lifelib models it."
+  ],
+  [
+    "product",
+    "Take a man of thirty-seven. He pays in two hundred euros a month for thirty years, seventy-two thousand in all. The money buys units in a fund. At sixty-seven, the fund turns into a pension, for as long as he lives. Until then, the insurer owes him units, not euros. If their price falls, the loss is his."
+  ],
+  [
+    "rate",
+    "Of that pension, one thing is guaranteed: the rate. For every ten thousand euros in the fund, he gets at least twenty-five a month, for life. That is fixed on the day he signs, thirty years ahead. If the rate at sixty-seven is higher, he gets that one. But how many ten thousands there will be, nobody can promise."
+  ],
+  [
+    "charges",
+    "Charges come off first. Of each two hundred euros, eight pays for running the contract. For the first five years, thirty more pays for selling it: eighteen hundred in all. So at first, only a hundred and sixty-two euros buys units. Then, every month, smaller charges take units away. And the fund has costs of its own."
+  ],
+  [
+    "leaving",
+    "He can leave at any time, but he gets only what his units are worth. In the model's main case, after one year, that is about four fifths of what he has paid in, and it takes almost eight years to catch up. If he dies, his family gets the fund, or all he has paid in, whichever is more."
+  ],
+  [
+    "tax",
+    "Tax rewards patience. While he saves, nothing is taxed. From sixty-two, after at least twelve years, he can take the money in one sum, and at most half of the gain is taxed. Or he waits for the pension, and only seventeen percent of it counts as income."
+  ],
+  [
+    "model",
+    "Now, the model. FRV_DE_S is built with modelx, and it has two spaces. Data reads six input files, once. Projection takes a contract number, and projects that contract, month by month."
+  ],
+  [
+    "month",
+    "The model counts in units. In the first month, a hundred and sixty-two euros buys one point six two of them. The price goes up a little. Then the charges take units away: three hundredths of one. What is left, one point five nine, opens the next month. Last, the model takes out the contracts that end."
+  ],
+  [
+    "split",
+    "But whose money is it? The fund is the saver's. So almost everything the model pays out is his own money: sixty-five thousand euros for each contract sold, and only four euros of that come from the insurer. That is why the insurer's cash flow leaves the fund out. It counts the charges coming in, and the costs going out."
+  ],
+  [
+    "repeat",
+    "Then the model repeats the month, three hundred and sixty times, until he is sixty-seven."
+  ],
+  [
+    "life",
+    "Here is that contract, if he stays. The fund is assumed to earn five percent a year. At first, the charges hold it below what he has paid in. Then it pulls ahead. At sixty-seven, it has reached almost a hundred and thirty thousand euros. At twenty-five for every ten thousand, that is a pension of three hundred and twenty-four euros a month."
+  ],
+  [
+    "costs",
+    "What did the charges cost him? Without them, he would have a hundred and sixty-four thousand. His five percent a year has become three point seven, and in Germany, the insurer has to show him that gap before he signs. More than half of it comes from the charges that look smallest: three quarters of a percent of the fund, every year."
+  ],
+  [
+    "random",
+    "But no one knows what a fund will earn. Here are a thousand random markets, with the same average growth. The rate is the same in all of them. The pension is not. In the middle, it is about three hundred and thirty-five euros a month. In the worst tenth, less than a hundred and seventy. In the best, more than seven hundred."
+  ],
+  [
+    "stay",
+    "Most contracts never get that far. In the model, six in every hundred savers leave each year at first, then fewer, until a jump at sixty-two, when the tax rule is met. Out of a thousand, about three hundred reach sixty-seven."
+  ],
+  [
+    "insurer",
+    "And the insurer? On the first day, it spends two thousand euros, most of it on the sale. It earns that back from the charges, but only if people stay, and it breaks even in the ninth year. In the end, the model leaves it two thousand euros for each contract sold. In a bad market, it earns less. But even in the worst of the thousand, it doesn't lose money. The losses are the saver's."
+  ],
+  [
+    "end",
+    "The unit-linked deferred annuity, opened up. You'll find the model, its specification, and its sources in delib, part of lifelib."
+  ]
+]
