@@ -1,0 +1,24 @@
+title = "Pension Savings in South Korea"
+model = "krlib/products/pension_savings/Pension_KR_S"
+notes = """
+krlib is spoken as “K R lib”, Pension_KR_S as “pension, K R S”, and the currency, won, as “wahn”.
+
+The contract on screen is model point 1: a man of 40 who pays ₩500,000 a month for 20 years, and takes an income for life from 65 with the first ten years guaranteed. Three more contracts run as krlib ships them: a woman in his place (model point 2), the guarantee at work (6) and a newer life table (7).
+
+Five runs are not part of krlib, and the video says so on screen: his account paid out over ten years, a rate of 3% all the way, the guaranteed minimum rate all the way, twenty years guaranteed, and his contract at the cancellation rates of ordinary savings (krlib has these rates, but for model point 5).
+
+The cancellation rates are krlib's assumptions, as no figures by year are public. The life table is krlib's too: it follows the few rates that two insurers publish, and matches a published example of the income that an account buys. The thousand contracts are whole numbers that follow the model's counts.
+
+The tax rules and the number of savers are in the `product-spec.md` and `sources.md` of the product in krlib. The tax rates were checked again on 1 January 2027.
+"""
+
+[say]
+krlib = "kˌeɪˈɑːɹlˌɪb"
+
+[fix]
+# "won", the currency, is said "wahn", so that it is not heard as "one"
+"θˈaʊzənd wˈʌn" = "θˈaʊzənd wˈɑːn"
+"mˈɪliən wˈʌn" = "mˈɪliən wˈɑːn"
+"ˈiːtʃ wˈʌn" = "ˈiːtʃ wˈɑːn"
+# "sixteen" is stressed on its second half, so that it is not heard as "sixty"
+"sˈɪkstiːn" = "sɪkstˈiːn"
