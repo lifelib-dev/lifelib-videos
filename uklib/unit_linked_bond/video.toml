@@ -1,0 +1,24 @@
+title = "Unit-Linked Bond"
+model = "uklib/products/unit_linked_bond/ULB_UK_S"
+notes = """
+ULB_UK_S is spoken as “U L B, U K S”, and uklib as “U K lib”.
+
+The bond on screen is model point 1, a man of 65 who pays in £100,000 and takes out 5% of it a year. Model point 2, the same
+bond with nothing taken out, gives the charges chart, the two ways of taking money out, and the “left alone” line.
+
+Some things on screen are not part of uklib: the unit price of the opening scene, which is made up; what £100,000 grows to at
+5% a year before tax and costs; the income tax side of taking money out, which applies the 5% allowance to the model’s values;
+and the last results scene. Its ten extra runs of model point 1, with one assumption at a time halved or half as high again, are
+made in a temporary copy (see data.py).
+
+The 5% return, the 20% tax on it, the charges and the rates of cashing in are assumptions of uklib.
+"""
+
+[say]
+uklib = "jˌuːkˈeɪlˌɪb"  # "U K lib"
+
+[fix]
+"jˈuːs ɪt tʊ" = "jˈuːz ɪt tʊ"  # "use it to", the verb
+# "sixteen" and "seventeen" are stressed on their second half, so that they are not heard as "sixty" and "seventy"
+"sˈɪkstiːn" = "sɪkstˈiːn"
+"sˈɛvəntˌiːn" = "sˌɛvəntˈiːn"
