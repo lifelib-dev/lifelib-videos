@@ -9,14 +9,16 @@ def thumb(c):
     c.drawImage(BG, 0, 0)
     z = 150
     c.save()
-    c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(100, 70, z, z), 18, 18), True)
-    c.drawImageRect(LOGO, skia.Rect.MakeXYWH(100, 70, z, z), skia.SamplingOptions(skia.CubicResampler.Mitchell()))
+    c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(100, 84, z, z), 18, 18), True)
+    c.drawImageRect(LOGO, skia.Rect.MakeXYWH(100, 84, z, z), skia.SamplingOptions(skia.CubicResampler.Mitchell()))
     c.restore()
-    txt(c, "lifelib", 284, 180, "b", 108)
-    txt(c, "Japan", 102, 314, "s", 62, AMBER)
+    txt(c, "lifelib", 284, 194, "b", 108)
+    txt(c, "Japan", 102, 320, "s", 64, AMBER)
     for i, s in enumerate(("Survivor", "Income", "Term")):
-        txt(c, s, 90, 494 + i * 182, "b", 194)
-    txt(c, "jplib · IncomeTerm_JP_S", 102, 962, "m", 48, TEAL)
+        txt(c, s, 93, 474 + i * 144, "b", 160)
+    txt(c, "How it works, and", 100, 846, "s", 58, TEAL)
+    txt(c, "how lifelib models it", 100, 916, "s", 58, TEAL)
+    txt(c, "jplib · IncomeTerm_JP_S", 102, 982, "m", 38, MUTED)
     # one row for each of nine lives: premiums until the death, then an income, and always to the same end
     x, p, y, h, n = 1150, 42, 166, 82, 16
     for r in range(9):
