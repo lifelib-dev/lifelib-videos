@@ -228,6 +228,7 @@ def s_product(c, t, a, t0):
     f = a * ap(t, st)
     txt(c, gbp(B["income"]), 1022, 376, "b", 76, TEAL, f)
     txt(c, "a year at the start", 1022, 420, "r", 30, SOFT, f)
+    txt(c, "An example contract in uklib, not a quote", 1824, 986, "r", 24, MUTED, f, 1)
     line(c, X(0) + 10, 440, X(0) + 10, Z - B["yearly"][0] * k - 8, TEAL, f, 2.5, [6, 8])
     # after thirty days there is no way back
     days, back, good, none = (T(w, -0.1) for w in ("But after", "there is no way", "The terms", "nothing to cash"))
@@ -620,7 +621,7 @@ def s_health(c, t, a, t0):
         txt(c, str(g), X(g) + 20, 956, "r", 25, MUTED, q, 0.5)
     txt(
         c,
-        "Level incomes. Standard terms pay at the start of each month, and the other at the end.",
+        "Example incomes in uklib, both level. Standard terms pay at the start of each month, and the other at the end.",
         1824,
         986,
         "r",
@@ -1033,7 +1034,7 @@ def s_cash(c, t, a, t0):
         f * ap(t, inv + 0.4),
         0.5,
     )
-    note = "Projection[2]: expected amounts for one contract, by contract year, undiscounted"
+    note = "Projection[2]: expected amounts for one contract, by contract year, undiscounted, on uklib’s example assumptions"
     txt(c, note, 96, 950, "r", 25, MUTED, q * (1 - z))
     # what makes the matching possible, and what it earns
     e0, hold_, rule, name = U("That is", -0.1), U("and hold", -0.1), U("UK rules", -0.1), U("matching adj", -0.1)
