@@ -13,11 +13,12 @@ def thumb(c):
     c.drawImageRect(LOGO, skia.Rect.MakeXYWH(100, 84, z, z), skia.SamplingOptions(skia.CubicResampler.Mitchell()))
     c.restore()
     txt(c, "lifelib", 284, 194, "b", 108)
-    txt(c, "Japan", 100, 384, "s", 72, AMBER)
-    txt(c, "Whole", 92, 550, "b", 176)
-    txt(c, "Life", 92, 732, "b", 176)
-    txt(c, "How it works, and", 100, 856, "s", 62, TEAL)
-    txt(c, "how lifelib models it", 100, 936, "s", 62, TEAL)
+    txt(c, "Japan", 102, 322, "s", 64, AMBER)
+    txt(c, "Whole", 91, 514, "b", 224)
+    txt(c, "Life", 91, 718, "b", 224)
+    txt(c, "How it works, and", 100, 832, "s", 58, TEAL)
+    txt(c, "how lifelib models it", 100, 906, "s", 58, TEAL)
+    txt(c, "jplib · WholeLife_JP_S", 102, 980, "m", 38, MUTED)
     X = lambda y: 1180 + y / 40 * 644
     B, H_ = 800, 520
     Y = lambda v: B - v / SA * H_
