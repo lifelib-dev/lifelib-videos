@@ -995,7 +995,7 @@ def s_cases(c, t, a, t0):
     txt(c, "age", X(40) - 50, 922, "r", 24, MUTED, q, 0.5)
     e = io(P(t, t0 + 0.4, kor + 0.6))
     poly(c, [(X(40), V(0)), (X(50), V(PAID)), (X(60), V(PAID))], AMBER, a, 4, e, [14, 11])
-    txt(c, "paid in", X(43.9), V(21e6), "s", 30, AMBER, a * ap(t, t0 + 1.2), 1)
+    txt(c, "paid in", X(44.1), V(22e6), "s", 30, AMBER, a * ap(t, t0 + 1.2), 1)
     lines = ((LOW, SOFT, one, "−1%"), (MAIN, TEAL, two, "2.5%"), (HIGH, LIME, thr, "3.75%"))
     for d, col, s, l in lines:
         m = T60 * io(P(t, s, s + 1.5))
@@ -1007,7 +1007,7 @@ def s_cases(c, t, a, t0):
             poly(c, L, col, a * dim, 6)
             circ(c, *L[-1], 10, col, a * dim)
         txt(c, l, X(60) + 22, V(d["av"][-1]) + 11, "b", 34, col, a * dim * ap(t, s + 1.2))
-    hatch(c, X(60) - 9, V(PAID), 18, V(LOW["av"][-1]) - V(PAID), PURPLE, a * ap(t, adds) * 2)
+    rect(c, X(60) - 9, V(PAID), 18, V(LOW["av"][-1]) - V(PAID), PURPLE, a * ap(t, adds) * 0.55, 4)
     # the account at sixty, and the pension that it buys
     f = a * ap(t, t0 + 0.35)
     card(c, 1132, 228, 692, 718, LINE, f, 20)
@@ -1041,7 +1041,7 @@ def s_cases(c, t, a, t0):
         if d is LOW:
             e = io(P(t, adds, adds + 0.9))
             hh = d["top"] * K * e
-            hatch(c, x, Z - v * K - hh, bw, hh, PURPLE, a * 2.2 * (e > 0))
+            rect(c, x, Z - v * K - hh, bw, hh, PURPLE, a * 0.4 * (e > 0), 5)
             rect(c, x, Z - v * K - hh, bw, hh, PURPLE, a * (e > 0), 5, 4)
             txt(c, f"+ {mil(d['top'])}", x + bw / 2, Z - v * K - hh / 2 + 12, "b", 30, WHITE, a * P(e, 0.6, 1), 0.5)
             txt(c, mil(PAID), x + bw / 2, Z - PAID * K - 18, "b", 34, WHITE, a * ap(t, bring + 0.3), 0.5)
@@ -1136,7 +1136,9 @@ def s_random(c, t, a, t0):
         poly(c, L, WHITE, g, 6)
         circ(c, *L[-1], 9, WHITE, g)
     e = a * ap(t, main + 0.3) * max(1 - P(t, here, here + 0.4), o)
-    txt(c, "the main case", RX(55.2), RV(50e6), "s", 31, WHITE, e, 0.5)
+    txt(c, "the main case", RX(55), RV(54.3e6), "s", 31, WHITE, e, 0.5)
+    e = a * ap(t, noth) * (1 - P(t, here, here + 0.4))
+    txt(c, "the insurer adds nothing", RX(55), RV(49.2e6), "r", 27, SOFT, e, 0.5)
     # where they end
     x0 = RX(60) + 12
     S = 224 / max(HIST)
