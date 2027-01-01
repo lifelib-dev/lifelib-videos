@@ -1,0 +1,18 @@
+title = "Pension Annuity"
+model = "uklib/products/pension_annuity/PA_UK_S"
+notes = """
+uklib is spoken as “U K lib”, and PA_UK_S as “P A, U K S”.
+
+The contract on screen is model point 2: a man of 65 who pays £100,000 for £5,400 a year, paid quarterly and rising by 3% a year, with half for his wife of 62 and value protection of half the price. The pot of £133,333 is that price before a quarter is taken in cash. The early death in the second year is model points 1, 3 and 4, which are the same contract with the death given. The incomes of £6,657 and £7,900 are model points 5 and 8. They are example figures, and the two are not paid on the same day of the month, as a note on screen says.
+
+Two runs are not part of uklib. The chart of past inflation gives the model's own formulas the retail prices index of each September from 2006 to 2026 (Office for National Statistics, series CHAW, under the Open Government Licence v3.0), where uklib assumes 3% a year. All four incomes start at £5,400 there, so that their growth compares. The last scene lets death rates fall by 2.5% a year instead of 1.25%. Both are labelled on screen.
+
+The cancellation period, the limit on tax-free cash, the rules for RPI and for the cap, the two kinds of cover for an early death, and the matching adjustment are in the `product-spec.md` and `sources.md` of the product in uklib.
+"""
+
+[say]
+uklib = "jˌuːkˈeɪlˌɪb"
+
+[fix]
+# "fifteen" is stressed on its second half, so that it is not heard as "fifty"
+"fˈɪftiːn" = "fɪftˈiːn"
