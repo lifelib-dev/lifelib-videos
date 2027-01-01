@@ -800,9 +800,10 @@ def s_month(c, t, a, t0):
     e = ap(t, buy + 0.1, 0.6)
     coin(c, 1308, y, R * e, TEAL, a * e)
     e = ap(t, buy + 0.35, 0.6)
-    coin(c, 1626, y, R * e, TEAL, a * e, 0.62 - sliver)
-    col = mix(TEAL, RED, P(t, off, off + 0.3))
-    coin(c, 1626, y, R * e, col, a * e, sliver, -90 + (0.62 - sliver) * 360, 46 * gone)
+    coin(c, 1626, y, R * e, TEAL, a * e, 0.62 - sliver * (t >= off))
+    if t >= off:
+        col = mix(TEAL, RED, P(t, off, off + 0.3))
+        coin(c, 1626, y, R * e, col, a * e, sliver, -90 + (0.62 - sliver) * 360, 46 * gone)
     txt(c, "1 unit", 1308, y + 12, "b", 36, INK, a * ap(t, buy + 0.5), 0.5)
     txt(c, "0.62", 1666, y + 30, "b", 36, INK, a * ap(t, buy + 0.7) * (1 - P(t, off + 0.3, off + 0.6)), 0.5)
     txt(c, "0.59", 1666, y + 30, "b", 36, INK, a * P(t, off + 0.7, off + 1.0), 0.5)
@@ -1100,7 +1101,7 @@ def s_costs(c, t, a, t0):
     txt(c, "5.0%", x0 + 36, 370, "b", 80, LIME, a * ap(t, fiv))
     arrow(c, x0 + 254, 343, x0 + 322, 343, SOFT, a * ap(t, bec), 6, io(P(t, bec, bec + 0.4)))
     txt(c, f"{D['earned']['own']:.1%}", x0 + 354, 370, "b", 80, TEAL, a * ap(t, bec + 0.1))
-    for i, l in enumerate(("a gap of 1.3 points (Effektivkosten),", "which he is shown before he signs")):
+    for i, l in enumerate(("a gap of 1.3 points. Insurers have to show it,", "before he signs, as the Effektivkosten")):
         txt(c, l, x0 + 36, 418 + i * 38, "r", 29, SOFT, a * ap(t, ger + 0.2))
     # where it went
     h = P(t, mor - 0.6, mor - 0.2)
@@ -1125,7 +1126,7 @@ def s_costs(c, t, a, t0):
     txt(c, "of it", x0 + 636, y + 94, "r", 26, SOFT, e, 0.5)
     txt(
         c,
-        "Extra runs, not part of delib: the same contract without charges, then with one charge after another. On its other price lists the gap is 0.8 or 2.8 points.",
+        "The gap is the model’s own measure, not the legal one. Runs without charges are not part of delib. On its other price lists, the gap is 0.8 or 2.8 points.",
         96,
         984,
         "r",
