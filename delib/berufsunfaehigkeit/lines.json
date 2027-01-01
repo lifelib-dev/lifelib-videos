@@ -1,0 +1,22 @@
+[
+  ["title", "About one in four people in Germany will, at some point, be too ill or injured to do their job. Occupational disability insurance can pay them an income. Here is how it works, and how lifelib models it."],
+  ["job", "Take a woman of thirty, who works in an office. If illness or injury takes away half of what she did there, for six months or more, the policy pays her fifteen hundred euros a month. It doesn't matter that she could still do another job."],
+  ["state", "The state is much stricter. For its pension, any job counts. A surgeon who loses the use of one hand could still do other work, six hours a day. So the state pays nothing. A policy like hers pays in full."],
+  ["until", "While she is in claim, she pays no premiums, and the benefit rises by two percent a year. It goes on until she can work again, dies, or turns sixty-seven."],
+  ["back", "And if she recovers? By law, the insurer has to pay for three more months. Her policy adds six months' benefit, in one sum, to help her start again. Then she pays her old premium, and is covered as before."],
+  ["price", "The price depends a lot on the job. In an office, it's sixty-two euros a month. In a skilled manual trade, the same cover costs a hundred and eighty-two. And if she never claims, nothing comes back."],
+  ["prices", "Her contract shows two prices. Eighty-nine euros is the guaranteed maximum. Sixty-two is what she pays, because the insurer expects a surplus, and hands it back in advance. That discount can shrink, and then her premium goes up."],
+  ["model", "Now, the model. BU_DE_S is built with modelx, and it has two spaces. Data reads seven input files, once. Projection takes a policy number, and projects that policy, month by month."],
+  ["states", "A policy starts out active, and pays premiums. When a claim begins, it moves over here, and the insurer pays. After a recovery, it doesn't go straight back. First come the three months that the law asks for. Along the way, some people die, and some cancel."],
+  ["often", "How often does a claim begin? That climbs steeply with age: from about one in a thousand a year at thirty, to twenty-seven at sixty-six. A heavier job multiplies it, by up to four and a half. And one claim in five is turned down. All of these are stand-ins, for you to replace."],
+  ["length", "And how long does it last? In delib's table, a quarter recover in the first year, and then fewer and fewer. So the model keeps each month's new claims together. Every group has its own clock, for recoveries, and for the next rise in the benefit."],
+  ["premium", "The model also works out the price. It runs the policy a second time, on cautious assumptions: more claims, fewer recoveries, and nobody cancels. Then it finds the premium that just covers the benefits and the costs. That is the guaranteed maximum."],
+  ["month", "Every month runs in the same order. Take a hundred thousand policies, thirty years on. Forty-five thousand are active, and three thousand are in claim. First comes the money: premiums in, benefits and costs out."],
+  ["steps", "Then, people move. Twenty of the active die, seventy-six cancel, and fifty start a claim. In claim, nine die, and eighteen recover."],
+  ["repeat", "The next month starts from there. After four hundred and forty-four months, she is sixty-seven, and everything ends, even the benefits still being paid."],
+  ["fates", "Now follow a thousand policies, sold on the same day. More than half are cancelled along the way, and seventy people die. A hundred and fifteen claims begin. Forty-five end in recovery, and fifty run to the very last day."],
+  ["money", "Look at those claims alone. Almost four in five begin after fifty, and most of them are short. One in five begins earlier. Those can run for decades, and they take more than half of the money."],
+  ["cash", "What is left for the insurer? The first year is a loss, because selling a policy costs money. Then, for twenty-one years, more comes in than goes out. From fifty-two on, the benefits use it up again. In the end, it comes out almost exactly even."],
+  ["whatif", "Now, what if thirty percent more claims begin? At sixty-two euros, the insurer would end up four thousand euros short, on every policy. So it would cut the discount. At seventy-seven euros, it breaks even again. That is why there are two prices."],
+  ["end", "Occupational disability, opened up. You'll find the model, its specification, and its sources in delib, part of lifelib."]
+]
