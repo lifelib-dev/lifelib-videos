@@ -1,0 +1,18 @@
+title = "Cancer Insurance"
+model = "jplib/products/cancer/Cancer_JP_S"
+notes = """
+jplib is spoken as “J P lib”, Cancer_JP_S as “cancer, J P S”, and “in situ” as “in SIGH-too”.
+
+The policy on screen is model point 1: male 40, a base amount of ¥10,000, ¥3,000 a month. The premium is jplib's own illustrative figure. The dates and the care in the scenes from “The first ninety days” to “When it comes back” are an illustration.
+
+The 25.2 million policies in force (The Life Insurance Association of Japan, March 2025), the lifetime risk, the two ages by sex and the survival rates are as recorded in jplib's `product-spec.md`. The cancer figures need the attribution that the scene “How likely is a claim?” shows: Cancer Statistics. Cancer Information Service, National Cancer Center, Japan (National Cancer Registry, Ministry of Health, Labour and Welfare).
+
+The cost of a diagnosis with a five-year survival of 70% is a what-if that `data.py` runs in memory. jplib does not ship it.
+"""
+
+[say]
+jplib = "dʒˌeɪpˈiːlˌɪb"
+
+[fix]
+"ɪn sˈɪɾuː" = "ɪn sˈaɪtuː"
+"pˈeɪʃənts lˈaɪv" = "pˈeɪʃənts lˈɪv"
