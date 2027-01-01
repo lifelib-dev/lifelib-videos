@@ -1,0 +1,21 @@
+title = "Long-Term Care Annuity"
+model = "delib/products/pflegerentenversicherung/Pflege_DE_S"
+notes = """
+delib is spoken “D E lib”, and Pflege_DE_S “PFLAY-guh, D E S”. The year 2012 is said “twenty twelve”.
+
+The woman and the man are model points 1 and 2 as shipped, and every model figure is from a run that delib ships. The premium of €64.20 a month is the model's own: delib found no German price list for such a policy. The chances of needing care, of moving from grade to grade, of dying in care and of cancelling are delib's assumptions. So are the cancellation values, the costs and the margins in the price. German insurers share their surplus with their customers, and the model leaves that out.
+
+The model counts who is in care, and not who has ever been paid an annuity. `data.py` works that out from the model's own monthly probabilities. The thousand policies are drawn one by one so that their numbers follow these expected counts. Those who are paid an annuity are shown dying in the order in which they were first paid, which the model does not say.
+
+Two pictures are illustrations: the assessment that ends with 60 points, and the woman's course from 72 to 86.
+
+Four facts are not in delib, whose pages were written before them, and were checked on 1 January 2027. The grades begin at 15, 30, 50, 70 and 90 points since that day (section 15 of the Eleventh Book of the Social Code, as amended by the act in BGBl. 2026 I no. 438). A grade that someone already has stays until a new assessment. Residents of a nursing home pay €3,364 a month themselves in their first year, on average, on 1 July 2026 (vdek, the association of substitute health funds). And 12% of the people aged 70 to 74, and 88% of those aged 90 and over, needed care in December 2025 (Federal Statistical Office, 17 December 2026).
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"
+Pflege_DE_S = "pflˈeɪɡə dˌiːˌiːˈɛs"
+
+[fix]
+# the year is said "twenty twelve"
+"tˈuː θˈaʊzənd twˈɛlv" = "twˈɛnti twˈɛlv"
