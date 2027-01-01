@@ -1,0 +1,22 @@
+title = "Term Assurance"
+model = "uklib/products/term_assurance/Term_UK_S"
+notes = """
+uklib is spoken as “U K lib”, and Term_UK_S as “term, U K S”.
+
+The policies on screen are model points 1, 2 and 3, the same man of 35 with each of the three shapes: £150,000 of level cover, £150,000 of decreasing cover at 6%, and £1,000 a month of family income benefit. Each runs for 25 years at £12 a month, a round figure set for the model and not a market price.
+
+Two things are not part of uklib, and the screen says so. The premiums in the scene “How much is enough?” come from runs made for this video: `data.py` adds the same three policies at other premiums to a copy of the model, and finds the premium that brings the whole cash flow to zero, on uklib's illustrative rates, before interest and profit. The loan at 8% in the scene “Decreasing cover” is model point 2 with another `sched_rate`.
+
+The thousand policies are whole numbers that follow the model's counts.
+"""
+
+[say]
+uklib = "jˌuːkˈeɪlˌɪb"
+
+[fix]
+"dˈiːkɹiːsɪŋ" = "dɪkɹˈiːsɪŋ"  # "decreasing", the adjective, with the stress in the middle
+"fˈɪftiːn" = "fɪftˈiːn"  # "fifteen" and "seventeen" are stressed on their last part, so that neither is heard as a multiple of ten
+"sˈɛvəntˌiːn" = "sˌɛvəntˈiːn"
+"jˈuːs ɐ ɹˈaʊnd" = "jˈuːz ɐ ɹˈaʊnd"  # "use a round figure", the verb
+"dʒˈʌst wˌʌn" = "dʒˈʌst wˈʌn"  # "just one" and "adds one", with the number stressed
+"ˈædz wˌʌn" = "ˈædz wˈʌn"
