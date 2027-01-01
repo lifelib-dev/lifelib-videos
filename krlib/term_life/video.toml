@@ -1,0 +1,29 @@
+title = "Term Life in South Korea"
+model = "krlib/products/term_life/Term_KR_S"
+notes = """
+krlib is spoken as “K R lib”, and Term_KR_S as “term, K R S”. The currency is spoken “wahn”.
+
+The two policies on screen are model points 1 and 3, both for a man of 40 and ₩100,000,000: twenty years at one price, and ten-year terms that renew up to 80. The answer for “the first term only” is model point 4, the same as 3 with `contract_boundary` set to `current_term`.
+
+Their prices are published ones, and so are the seven online prices, the standard form and its surrender values, as recorded in krlib's `product-spec.md` and `sources.md`. The prices of the two kinds come from two different insurers. That insurers had assumed high lapses, and that the regulators set the curve in 2024, is from the press release cited there as [REG-R27].
+
+One thing is not part of krlib, and the screen says so: the run in which 4.6% of the owners leave every year. `data.py` makes it by changing one cell of `lapse_table.csv` in a copy of the model. The thousand policies are whole numbers that follow the model's counts.
+"""
+
+[say]
+krlib = "kˌeɪˈɑːɹlˌɪb"
+
+[fix]
+# the currency "won" is said "wahn", and not like the number. A [say] entry would change every "one" in a line too
+"θˈaʊzənd wˈʌn" = "θˈaʊzənd wˈɑːn"
+"mˈɪliən wˈʌn" = "mˈɪliən wˈɑːn"
+# numbers in "-teen" are stressed on their second half, so that none is heard as a multiple of ten
+"θˈɜːtiːn" = "θɜːtˈiːn"
+"fˈɔːɹtiːn" = "fɔːɹtˈiːn"
+"fˈɪftiːn" = "fɪftˈiːn"
+"ˈeɪtiːn" = "eɪtˈiːn"
+"tˈuː θˈaʊzənd twˈɛnti fˈɔːɹ" = "twˈɛnti twˈɛnti fˈɔːɹ"  # 2024, "twenty twenty-four"
+"ɹᵻnjˈuːəl" = "ɹᵻnˈuːəl"  # "renewal", with the same vowel as "renewable"
+"lˈaɪflɪb jˈuːsᵻz" = "lˈaɪflɪb jˈuːzᵻz"  # "lifelib uses", the verb
+"kwˈɪts bᵻfˌɔːɹ ðˌɛm" = "kwˈɪts bᵻfˈɔːɹ ðˌɛm"  # "quits before them", with "before" stressed
+"ðæt wɛnt ˌɔn" = "ðæt wɛnt ˈɔn"  # "if that went on"

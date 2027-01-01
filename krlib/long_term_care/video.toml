@@ -1,0 +1,27 @@
+title = "Long-Term Care Insurance"
+model = "krlib/products/long_term_care/LTC_KR_S"
+notes = """
+LTC_KR_S is spoken letter by letter, “L T C, K R S”, and krlib as “K R lib”. The currency won is said “wahn”, so that it is not heard as “one”.
+
+The policy on screen is model point 1. In the last scene, `data.py` moves the line for grade 2 from 75 to 70 points in a temporary copy of the model, which gives it a third of grade 3, as if the scores were spread evenly from 60 to 75. krlib does not ship that run.
+
+The share of men who hold a grade, and the number of people with each grade, are the public scheme's count for the end of 2024, as in krlib's `product-spec.md`. That people with grade 1 or 2 die at three times the usual rate, and that one in five of them comes straight from good health, are krlib's assumptions. The interest of 2% a year is a pricing rate that one insurer has published.
+
+Two facts are not in krlib and were checked on 1 January 2027. The committee that decides on a grade has 15 members (the public scheme's own page, longtermcare.or.kr). The entry line went from 55 to 53 points in July 2012, and to 51 in July 2013 (the amendments of the long-term care act's decree).
+
+The people who stand above the scale of points are an illustration. The thousand policies are drawn one by one so that their numbers follow the model's expected counts.
+"""
+
+[say]
+krlib = "kˌeɪˈɑːɹlˌɪb"
+
+[fix]
+# "won", the currency, is said "wahn", so that it is not heard as "one"
+"mˈɪliən wˈʌn" = "mˈɪliən wˈɑːn"
+"θˈaʊzənd wˈʌn" = "θˈaʊzənd wˈɑːn"
+"hˈʌndɹɪd wˈʌn" = "hˈʌndɹɪd wˈɑːn"
+# the years are said "twenty twelve" and "twenty thirteen", and "teen" is stressed, so that it is not heard as "thirty"
+"tˈuː θˈaʊzənd twˈɛlv" = "twˈɛnti twˈɛlv"
+"tˈuː θˈaʊzənd θˈɜːtiːn" = "twˈɛnti θɜːtˈiːn"
+# "that one in five": one in five, and not "that one"
+"ðˈætwˌʌn ɪn fˈaɪv" = "ðæt wˈʌn ɪn fˈaɪv"

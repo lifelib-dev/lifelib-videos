@@ -1,0 +1,28 @@
+title = "Variable Annuity in South Korea"
+model = "krlib/products/variable_annuity/VA_KR_S"
+notes = """
+`VA_KR_S` is spoken “V A, K R S”, and krlib “K R lib”.
+
+The contract on screen is model point 1, a man of 40 who pays in ₩300,000 a month for ten years and draws his pension from 60. \
+Points 4 and 5 are the same contract at the other two returns that a Korean illustration has to show. All three run as shipped.
+
+Some markets on screen are not in krlib: the one of the opening chapter, in which the account rises and falls, the falling one \
+of the guarantee scene, and the thousand random ones. `data.py` makes them by adding random swings to the funds’ returns of \
+model point 1, 20% a year for stocks and 5% for bonds, in memory only. The swings are made up for the video. Each fund keeps \
+the average compound growth that krlib gives it. The model does not rebalance the funds, so that in these markets the share \
+in bonds drifts.
+
+The three returns follow the rule for 2026, when the average declared rate was 2.50%.
+
+That about three in ten variable policies last seven years comes from the Financial Supervisory Service (November 2016, 30%) and \
+the Korea Insurance Research Institute (2018, below 30%). It covers all variable insurance, not only variable annuities.
+"""
+
+[say]
+krlib = "kˌeɪˈɑːɹlˌɪb"  # "K R lib"
+
+[fix]
+# the currency is "wahn", not "one"
+"θˈaʊzənd wˈʌn" = "θˈaʊzənd wˈɑːn"
+"mˈɪliən wˈʌn" = "mˈɪliən wˈɑːn"
+"nˈaɪntisˈɛvən wˈʌn" = "nˈaɪntisˈɛvən wˈɑːn"
