@@ -1,0 +1,21 @@
+title = "Term Life in Germany"
+model = "delib/products/risikolebensversicherung/RLV_DE_S"
+notes = """
+delib is spoken as “D E lib”, and RLV_DE_S as “R L V, D E S”. The two German words, Bruttobeitrag and Zahlbeitrag, are each said once. After that they are “the maximum” and “the bill”.
+
+The policies on screen are model points 1 and 2, a man and a woman of 35 with €300,000 of level cover for 25 years. The two falling shapes are those of points 4 and 5. German insurers don't publish their rates, so both premiums are worked out by the model on delib's illustrative rates, and are not market prices. That the price allows for nine deaths where four are expected is delib's assumption too. The published pair of premiums, €18.21 and €8.20 a month, is the specimen policy cited as [S2] in delib's `sources.md`.
+
+Two runs are not part of delib, and the screen says so. For the scene “What the gap is for”, `data.py` doubles every expected death rate (`mort_be_factor = 2`), and then takes the discount away as well (`decl_scale = 0`). The results are averages of points 1 and 2. The cut in the discount in “What is guaranteed, and what isn’t” is an example, and the picture that opens “Where the discount comes from” is a sketch.
+
+In the first month the claim is worked out on €291,000, which is the sum insured less 3%. delib takes that off for the exclusion in the first three years (section 161 of the insurance contract act, VVG). The thousand policies are whole numbers that follow the model's counts.
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"
+Bruttobeitrag = "bɹˈʊtoʊbˌaɪtɹɑːk"
+Zahlbeitrag = "tsˈɑːlbˌaɪtɹɑːk"
+
+[fix]
+"fˈɔːɹtiːn" = "fˌɔːɹtˈiːn"  # "fourteen" and "fifteen" are stressed on their last part, so that neither is heard as a multiple of ten
+"fˈɪftiːn" = "fˌɪftˈiːn"
+"tˈuː θˈaʊzənd twˈɛlv" = "twˈɛnti twˈɛlv"  # 2012, "twenty twelve"
