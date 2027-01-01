@@ -982,7 +982,7 @@ def s_ledgers(c, t, a, t0):
     g = a * ap(t, paid + 0.5)
     words = (
         "How long people live is an assumption: the German life table",
-        "for annuities, DAV 2004 R, isn’t public. delib brings a",
+        "for annuities, DAV 2004 R, belongs to the DAV, so delib has a",
         "stand-in of the same shape, to be replaced by the user.",
     )
     wrap(c, words, 1060, 846, "r", 25, SOFT, g)
