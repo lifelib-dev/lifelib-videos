@@ -356,7 +356,6 @@ def s_birth(c, t, a, t0):
         T("for being born", 0.1),
         T("for days in", 0.1),
     )
-    q = a * ap(t, t0 + 0.2)
     other = io(P(t, lost - 0.3, lost + 0.4)) * (1 - io(P(t, year - 0.5, year + 0.1)))  # the other way it can go
     go = lerp(1, 0.13, other)
     for y, l1, l2, col, s in (
@@ -490,9 +489,8 @@ def s_waiver(c, t, a, t0):
     T = lambda w, d=0: at("waiver", w, d)
     head(c, t, a, t0, "How it works", "One policy, two lives")
     korean(c, "napip myeonje", a, t, t0 + 0.6)
-    dies, dis, stop, on, same, ill, two = (
+    dies, stop, on, same, ill, two = (
         T("dies", 0.1),
-        T("severely disabled", -0.1),
         T("The premiums stop", 0.2),
         T("the child's cover", 0.2),
         T("The same", -0.2),
@@ -697,14 +695,13 @@ def s_model(c, t, a, t0):
 def s_clocks(c, t, a, t0):
     T = lambda w, d=0: at("clocks", w, d)
     head(c, t, a, t0, "The model", "Two clocks")
-    one, sign, prem, other, birth, risk, then, apart, run, turns, still = (
+    one, sign, prem, other, birth, risk, apart, run, turns, still = (
         T("One is", -0.1),
         T("It starts at signing", 0.1),
         T("and it counts", 0.3),
         T("The other", -0.1),
         T("It starts at birth", 0.3),
         T("and it sets", 0.3),
-        T("From then", -0.1),
         T("five months apart", -0.3),
         T("When the contract"),
         T("a hundred", 0.2),
