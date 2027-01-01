@@ -1,0 +1,22 @@
+title = "Classic Deferred Annuity in Germany"
+model = "delib/products/klassische_rentenversicherung/RV_DE_S"
+notes = """
+delib is spoken as “D E lib”, and RV_DE_S as “R V, D E S”.
+
+The contract on screen is model point 1 throughout: a man of 50 who pays €3,000 a year for 17 years and draws a pension from 67. The older contract, with 2.75% guaranteed, is model point 6. The thousand contracts are whole numbers that follow the model's counts.
+
+The declared rate of 2.55%, the annuity factors of 28 and 32, the charges, the cancellation rates and the three in ten who take the money are the model's assumptions. The €143 a month that was certain on the day he signed is not a figure of the model: it is the guaranteed savings at 67, €51,070, turned into a pension at the promised factor of 28.
+
+Two runs are not part of delib, and are labelled on screen. In one, he stops paying after ten years (€133 a month). In the other, model point 1 gets delib's own low scenarios for the declared rate and the annuity factor (€170 a month).
+
+Three facts come from outside delib: the history of the maximum rate (German Association of Actuaries, https://aktuar.de/content/PDF/Fachwissen/H%C3%B6chstrechnungszins_in_der_Lebensversicherung.pdf), the 19.8 million contracts (GDV, https://www.gdv.de/gdv/statistik/altersvorsorge-in-zahlen/zahl-der-klassischen-rentenversicherungen-im-jahr-2025-sinkt-199752) and the market's average declared rates for 2026 (https://www.cash-online.de/a/zinsanstieg-staerkt-lebensversicherer-klassische-policen-verlieren-im-neugeschaeft-713307/). The market's annuity factors, the tax rules and the minimum surrender value are in the `product-spec.md` and `sources.md` of the product in delib.
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"
+
+[fix]
+# the numbers in "-teen" are stressed on their second half, so that they are not heard as "forty", "sixty" and "seventy"
+"fˈɔːɹtiːn" = "fɔːɹtˈiːn"
+"sˈɪkstiːn" = "sɪkstˈiːn"
+"sˈɛvəntˌiːn" = "sˌɛvəntˈiːn"
