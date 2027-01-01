@@ -3,6 +3,7 @@
 The scripts behind the [lifelib](https://lifelib.io) videos.
 
 - `uslib/`: an explainer for each product of lifelib's US library, showing the product, its model and the results
+- `jplib/`: the same for each product of lifelib's Japanese library, also in English
 - `promo/`: a look back at lifelib and one at modelx, and the first promo clip
 
 Every video is drawn frame by frame in Python, with figures from the lifelib model that it explains, and is read by a

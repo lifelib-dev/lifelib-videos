@@ -1,0 +1,18 @@
+title = "Individual Annuity in Japan"
+model = "jplib/products/individual_annuity/Annuity_JP_S"
+notes = """
+jplib is spoken as “J P lib”, and Annuity_JP_S as “annuity, J P S”.
+
+The contract on screen is model point 1 throughout: a man of 30 who pays ¥180,000 a year for 30 years and takes ten yearly payments from 65. The income for life is model point 9, the same contract paid for life with the first ten payments guaranteed. The model prices it on the rates of the day he signs, while in practice the amount is set at 65, as a note on screen says.
+
+The 6.5% for expenses, the 1% kept at 65 and the cancellation rates are the model's assumptions. The first two are set to match a published example. The cancellation rates average 3.4% a year, the rate of the whole market in fiscal 2024. The thousand contracts are whole numbers that follow the model's counts.
+
+The household survey and the tax rules are in the `product-spec.md` and `sources.md` of the product in jplib.
+"""
+
+[say]
+jplib = "dʒˌeɪpˈiːlˌɪb"
+
+[fix]
+# "eighteen" is stressed on its second half, so that it is not heard as "eighty"
+"ˈeɪtiːn" = "eɪtˈiːn"
