@@ -1,0 +1,16 @@
+title = "Critical Illness Cover"
+model = "uklib/products/critical_illness/CI_UK_S"
+notes = """
+uklib is spoken as “U K lib”, and CI_UK_S as “C I, U K S”.
+
+The policy on screen is model point 1: a man of 40 who does not smoke, £100,000 until he is 65, £55 a month, with life cover. The premium and every rate in the model are uklib's own placeholders, and the industry's tables (CMI) are for subscribers only, so the cash flows show how the model works and not whether such a policy makes money. The ages in the product scenes (52, 58, 46 and 54) are examples.
+
+The product's terms are as recorded in uklib's `product-spec.md`. The 37 conditions are one insurer's list from uklib's research notes, in short names. The insurer is not named.
+
+“About four in five” is 0.4 million new policies with life cover and 88,000 without in 2024: ABI figures in the FCA's market study of pure protection, interim report MS24/1.4, January 2026, paragraph 3.6. That every policy must cover cancer, heart attack and stroke, and the years in which the model definitions changed, are from the ABI Guide to Minimum Standards for Critical Illness Cover, September 2022.
+
+The chance of a diagnosis that grows by 2% a year is a what-if that `data.py` runs in memory with `ci_trend` = 0.02. uklib ships 0.
+"""
+
+[say]
+uklib = "jˌuːkˈeɪlˌɪb"

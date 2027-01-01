@@ -1,0 +1,21 @@
+title = "With-Profits"
+model = "uklib/products/with_profits/WP_UK_S"
+notes = """
+The bonds on screen are model points 1 (+7% every year) and 2 (−15% every year), and the endowment is model point 5. \
+All three run as shipped. −15% year after year is a stress test, and the screen says so.
+
+The market that moves, in the opening, the asset share, smoothing and market value reduction scenes, is not in uklib. \
+`data.py` makes it up and runs model point 2 on it from the day the bond is bought, in memory only. Its first five years \
+end at the asset share (£30,000) and the payout (£29,500) that model point 2 starts from, so that its sixth year is the \
+one that the model part then goes through month by month.
+
+`WP_UK_S` is spoken "W P, U K S".
+"""
+
+[say]
+uklib = "jˌuːkˈeɪlˌɪb"  # "U K lib"
+
+# the numbers in "-teen" are stressed on their second half, so that none is heard as a multiple of ten
+[fix]
+"fˈɪftiːn" = "fɪftˈiːn"
+"θˈɜːtiːn" = "θɜːtˈiːn"

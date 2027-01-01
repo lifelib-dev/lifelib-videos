@@ -1,0 +1,25 @@
+title = "Whole of Life (UK)"
+model = "uklib/products/whole_of_life/WOL_UK_S"
+notes = """
+The over-50s plan on screen is model point 1: a woman of 70, non-smoker, £5,000 for £30 a month, premiums to 90. Its \
+premium, its cover and its tipping point, 13 years and 11 months, are those of the example in the FCA's market study of \
+pure protection (MS24/1, interim report, Annex 2, January 2026). The underwritten policy is point 5: a man of 40, \
+non-smoker, £150,000 for £101.25 a month, which uklib sets from the average in the same annex, £8.10 for each £1,000 of cover.
+
+The softer rule in the results is point 3. The plan that nobody lets lapse is not a run that uklib ships: it is point 1 \
+in a temporary copy of the model whose lapse rates are zero. uklib does not discount its cash flows: the interest of \
+about 3.6% a year that would close the gap of the underwritten policy is worked out by `data.py`.
+
+The thousand plans are the model's expected lapses and deaths, in whole numbers.
+
+`WOL_UK_S` is spoken "W O L, U K S", and "uklib" is spoken "U K lib".
+"""
+
+[say]
+uklib = "jˌuːkˈeɪlˌɪb"  # "U K lib"
+
+[fix]
+# "thirteen" and "nineteen" are stressed on their second half, so that they are not heard as "thirty" and "ninety"
+"θˈɜːtiːn" = "θɜːtˈiːn"
+"nˈaɪntiːn" = "naɪntˈiːn"
+"kˈæʃɪn" = "kˈæʃˌɪn"  # "cash-in", as two words
