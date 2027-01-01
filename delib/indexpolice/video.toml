@@ -1,0 +1,36 @@
+title = "Index-Participation Annuity (Indexpolice)"
+model = "delib/products/indexpolice/Index_DE_S"
+notes = """
+delib is spoken as “D E lib”, Index_DE_S as “index, D E S”, and Indexpolice as “index po-LEE-suh”, as in German.
+
+The contract on screen is model point 1: a man of 40 who pays in €2,400 a year until 67, and takes the index every year. \
+Two more contracts run as delib ships them: the same one with interest every year (model point 11), and the same one with 60% \
+of the index’s whole year instead of a cap (model point 2).
+
+The example market is delib’s own, `eqidx_vol17` of `index_return_table.csv`: monthly returns drawn at random, with a mean of \
+0.6% and a standard deviation of 5%. Only its years 9 and 10 are set by hand, as delib’s worked examples of a good year and of \
+one in which the index rises and pays nothing. The whole is an unlucky draw, as only 8 of the thousand random markets end lower.
+
+Three things on screen are not part of delib: the market of the opening and of the cover image, which is made up; the thousand \
+random markets; and the caps of 2.5% and 3.5%. `data.py` draws the random markets with the mean and the swings of delib’s \
+example, and runs model point 1 on each of them, in memory only. None is picked: market k comes from the random seed k.
+
+The cap of 3% and the profit share of 2.5% are delib’s assumptions. Its technical notes say that the two do not quite fit \
+together: at these swings, 2.5% would buy a cap somewhat above 3%. The scene about the caps says so too, and shows how much a \
+higher cap is worth.
+
+That about half of all index years in Germany have paid nothing so far comes from the yearly survey of the Institut für \
+Vorsorge und Finanzplanung (IVFP), as reported on 3 February 2026: \
+https://www.cash-online.de/a/ivfp-analyse-2026-50-prozent-der-vermittler-beraten-nicht-mehr-zu-indexpolicen-711129/
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"  # "D E lib"
+Indexpolice = "ˈɪndɛks pˌoʊlˈiːsə"  # "index po-LEE-suh": Police is the German word for a policy
+
+[fix]
+# these numbers are stressed on their second half, so that "nineteen" is not heard as "ninety"
+"θˈɜːtiːn" = "θˌɜːtˈiːn"
+"fˈɔːɹtiːn" = "fˌɔːɹtˈiːn"
+"sˈɛvəntˌiːn" = "sˌɛvəntˈiːn"
+"nˈaɪntiːn" = "nˌaɪntˈiːn"
