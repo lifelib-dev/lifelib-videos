@@ -16,7 +16,7 @@ def thumb(c):
     txt(c, "Germany", 102, 288, "s", 60, AMBER)
     for i, s in enumerate(("Classic", "Deferred", "Annuity")):
         txt(c, s, 93, 424 + i * 136, "b", 142)
-    txt(c, "Klassische Rentenversicherung", 102, 774, "r", 44, SOFT)
+    txt(c, "Klassische Rentenversicherung", 101, 776, "s", 46, SOFT)
     txt(c, "How it works, and", 100, 860, "s", 54, TEAL)
     txt(c, "how lifelib models it", 100, 926, "s", 54, TEAL)
     txt(c, "delib · RV_DE_S", 102, 996, "m", 38, MUTED)

@@ -81,7 +81,7 @@ def s_title(c, t, a, t0):
         v = ap(t, 0.4 + i * 0.12, 0.8)
         txt(c, s, 95, 352 + i * 156 + 30 * (1 - v), "b", 156, WHITE, a * v)
     v = ap(t, 0.9, 0.8)
-    txt(c, "Klassische Rentenversicherung", 104, 750 + 20 * (1 - v), "r", 42, SOFT, a * v)
+    txt(c, "Klassische Rentenversicherung", 103, 752 + 20 * (1 - v), "s", 46, SOFT, a * v)
     v = ap(t, T("Here is"))
     txt(c, "How it works, and how lifelib models it", 104, 832 + 20 * (1 - v), "r", 44, TEAL, a * v)
     v = ap(t, T("how lifelib"))
