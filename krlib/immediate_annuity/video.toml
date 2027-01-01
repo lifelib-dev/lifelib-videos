@@ -1,0 +1,22 @@
+title = "Immediate Annuity (South Korea)"
+model = "krlib/products/immediate_annuity/Immediate_KR_S"
+notes = """
+krlib is spoken as “K R lib”, and Immediate_KR_S as “Immediate, K R S”. The currency “won” is said “wahn”, so that it is not heard as “one”.
+
+The man on screen is 60 and pays ₩100,000,000. His three kinds of income are model points 1 (for life), 9 (a fixed term) and 6 (the inheritance type), and model point 7 is the same contract as 6, without the deduction. All of these are example figures, not quotes, and a note on screen says so.
+
+One run is not part of krlib, and the screen says so: in the scene on falling rates, model point 6 earns a declared rate of 1.5% a year instead of 2.5%.
+
+The terms of the product, the market study, the real contract whose income fell by 55%, the dispute up to the Supreme Court’s judgment of 2025, and the words of the contract before and after 2018 are in the `product-spec.md` and `sources.md` of the product in krlib. The words of the contract are translated and shortened for the video.
+
+The compensation that 17 insurers agreed to pay is later than those files. It is from a Korean news report of 5 December 2026, https://www.dailian.co.kr/news/view/1723602/, and it covers the difference between the minimum amount that was shown at the sale and what was paid.
+"""
+
+[say]
+krlib = "kˌeɪˈɑːɹlˌɪb"  # "K R lib"
+
+[fix]
+# "won", the currency, is said "wahn", so that it is not heard as "one"
+"θˈaʊzənd wˈʌn" = "θˈaʊzənd wˈɑːn"
+"mˈɪliən wˈʌn" = "mˈɪliən wˈɑːn"
+"sˈɛvəntˌiːn" = "sˌɛvəntˈiːn"  # "seventeen", not "seventy"
