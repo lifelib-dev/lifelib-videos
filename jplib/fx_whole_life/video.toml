@@ -1,0 +1,16 @@
+title = "Foreign-Currency Whole Life"
+model = "jplib/products/fx_whole_life/FXWholeLife_JP_S"
+notes = """
+FXWholeLife_JP_S is spoken as “F X whole life, J P S”, and jplib as “J P lib”.
+
+The policies on screen are model point 1, with a premium every month, and model point 3, with a single payment and a target. Of the three paths for the yen, one holds the exchange rate, and the stronger yen is the path that comes with jplib. The weaker yen is that path mirrored. `data.py` adds it in a temporary copy, and also model point 3 after interest rates have moved by one and by two points. The exchange rate in the scene on the target and the monthly rate in the scene on the two designs are made up, and the screen says so.
+
+The two interest rates in the scene `currency` were offered on new contracts in Japan from 16 to 31 August 2026. They come from the product specifications of whole_life and fx_whole_life in jplib.
+"""
+
+[say]
+jplib = "dʒˌeɪpˈiːlˌɪb"  # "J P lib"
+
+# "fifteen" is stressed on its second half, so that it is not heard as "fifty"
+[fix]
+"fˈɪftiːn" = "fɪftˈiːn"
