@@ -470,7 +470,8 @@ def s_renew(c, t, a, t0):
         txt(c, s, X0 + 76, y, "s", 34, WHITE, f)
     txt(
         c,
-        "An insurer’s published example, at today’s rates. Only three of the 45 term products on the public list renew.",
+        "An insurer’s published example, at today’s rates. "
+        "Only three of the 45 term products on the public list renew: two of them every ten years, and one every year.",
         96,
         984,
         "r",
@@ -880,7 +881,7 @@ def s_renewal(c, t, a, t0):
     txt(c, "an assumption: nobody publishes it", 376, 896, "s" if h > 0.5 else "r", 25, mix(SOFT, AMBER, h), g, 0.5)
     # 2 the premium for the new age
     f = a * ap(t, new + 0.1)
-    for j, (v, s1, s2) in enumerate(((L[0], "at 40", "t = 119"), (L[1], "at 50", "t = 120"))):
+    for j, (v, s1, s2) in enumerate(((L[0], "set at 40", "t = 119"), (L[1], "set at 50", "t = 120"))):
         x = 740 + j * 250
         g = f if j == 0 else a * ap(t, new + 0.5)
         h = v * 0.0155 * (1 if j == 0 else out(P(t, new + 0.5, new + 1.3)))
