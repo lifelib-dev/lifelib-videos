@@ -26,7 +26,7 @@ The contract on screen is model point 1 throughout: a man of 45 who signs in 202
 
 Three things are not part of delib, and are labelled so on screen: the man who stops paying after ten years (€392), the cover for his wife (€810), and the steps from the guaranteed pension (€637) to the full one. All are model point 1 with its inputs changed.
 
-How many stop paying, and how long people live, are assumptions of delib. The insurers publish no figures for the first, and the life table of the German actuaries for annuities, DAV 2004 R, is not public. The thousand contracts are whole numbers that follow the model's counts.
+How many stop paying, and how long people live, are assumptions of delib. The insurers publish no figures for the first. For the second, the German life table for annuities, DAV 2004 R, belongs to the DAV, the association of German actuaries, so delib has a stand-in of the same shape. The thousand contracts are whole numbers that follow the model's counts.
 
 The tax figures were checked on 1 January 2027: the limit of €32,308 for 2027, and the taxable part of a pension by the year in which it starts (income tax act, section 22). The tax rates of 42% and 25% are examples. The 2.9 million contracts are those of the end of 2025 (GDV). The rules are in the `product-spec.md` and `sources.md` of the product in delib.
 
