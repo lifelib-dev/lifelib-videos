@@ -1,0 +1,23 @@
+title = "Riester Pension in Germany"
+model = "delib/products/riester_rente/Riester_DE_S"
+notes = """
+delib is spoken as “D E lib”, Riester as “REE-ster”, and Riester_DE_S as “Riester, D E S”.
+
+The contract on screen is model point 1: a woman of 50 who signed three years ago, earns €42,000 a year and has one child. Four more contracts run as delib ships them: a mother of two with low pay (model point 4), a man who pays half of what he should (7), a woman who signed at 57, at an interest rate of 0.5% (11), and a man who signed at 60 and takes his pension at 62 (13). Model point 10, a woman who stops paying, is only named.
+
+One thing is not part of delib, and the video says so on screen: the lines that show the account at other interest rates, for model points 1, 11 and 13.
+
+The interest rate, the charges, the pension rate and the numbers of people who leave are delib's assumptions. The thousand contracts are whole numbers that follow the model's counts.
+
+The rules on the state's money, the guarantee and the ways out are in the `product-spec.md` and `sources.md` of the product in delib. Two things were looked up on 1 January 2027. The number of contracts, and the share of them that nobody pays into, are from the Federal Ministry of Labour (https://www.bmas.de/DE/Service/Statistiken-Open-Data/Statistik-zu-Riester-Vertraegen/statistik-zusaetzliche-altersvorsorge.html). The end of new contracts after 2026, and the old rules for the contracts that exist, are in the act as it was passed (https://dserver.bundestag.de/brd/2026/0206-26.pdf, article 2 number 3 and article 6 number 17).
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"
+2027 = "twˈɛnti twˈɛntisˈɛvən"
+
+[fix]
+# "fifteen" and "eighteen" are stressed on their second half, so that they are not heard as "fifty" and "eighty"
+"fˈɪftiːn hæv" = "fɪftˈiːn hæv"
+"ˈeɪtiːn jˈʊɹɹoʊz" = "eɪtˈiːn jˈʊɹɹoʊz"
+"pˈeɪz ˌɪntʊ" = "pˈeɪz ˈɪntuː"  # "pays into", at the end of a sentence
