@@ -1,0 +1,10 @@
+title = "Endowment"
+model = "jplib/products/endowment/Endowment_JP_S"
+notes = """
+Endowment_JP_S is spoken as “endowment, J P S”, and jplib as “J P lib”.
+
+Two policies are on screen: the endowment is model point 1, and the education endowment is model point 2. Points 3 and 7 are only named, in the scene on the model.
+"""
+
+[say]
+jplib = "dʒˌeɪpˈiːlˌɪb"
