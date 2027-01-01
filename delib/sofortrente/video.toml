@@ -1,0 +1,28 @@
+title = "Immediate Life Annuity (Germany)"
+model = "delib/products/sofortrente/Sofort_DE_S"
+notes = """
+delib is spoken as “D E lib”, Sofort_DE_S as “zo-FORT, D E S”, and Sofortrente as “zo-FORT-ren-tuh”.
+
+The man on screen is 65 and pays €100,000. His contract is model point 1 of delib. The covers for an early death are model points 2 (none), 1 (a guarantee period of ten years), 3 (money back) and 4 (an income for his wife of 62). All of these are example figures, not quotes, and a note on screen says so. Real offers can be lower. An example that one insurer has published, for a person of 65 with a guarantee period of twenty years, comes to €302 a month for €100,000, before surplus (source S8 in delib). The model gives €337 on the same terms, 11% more.
+
+Three things are not part of delib, and the screen says so: his guaranteed amount at 0.25%, the limit that applied until the end of 2024, the same contract for a woman, and the level and the rising income in the scene on how the surplus is paid. These two are worked out so that they are worth as much as the surplus of his contract. In two scenes the surplus is cut. That is only drawn as an example, as the model never cuts it.
+
+The death rates are an example set made for delib, not the table that German insurers use. So the ages of 86 and 90 are what the model gives, and not a statistic.
+
+The rules are in the `product-spec.md` and `sources.md` of the product in delib: the share of 18% that is taxable, the thirty days, the limit on the interest rate, one price for men and women since 21 December 2012, and the 90% of the gains that go to the customers. The three ways to pay the surplus are there too. The limit is still 1% in 2026 and 2027, which is from a German news report of 25 November 2026, https://www.cash-online.de/a/dav-empfiehlt-hoechstrechnungszins-von-einem-prozent-auch-fuer-2028-731581/.
+"""
+
+[say]
+delib = "dˌiːˈiːlˌɪb"  # "D E lib"
+Sofort_DE_S = "zoʊfˈɔːɹt dˌiːˈiː ˈɛs"  # "zo-FORT, D E S"
+Sofortrente = "zoʊfˈɔːɹtɹˌɛntə"  # "zo-FORT-ren-tuh"
+
+[fix]
+"jˈʊɹɹoʊz" = "jˈʊɹoʊz"  # "euros", with a single r
+# "live", the verb: after "women", and after "men"
+"wˈɪmɪn lˈaɪv" = "wˈɪmɪn lˈɪv"
+"mˈɛn lˈaɪv" = "mˈɛn lˈɪv"
+# "-teen" is stressed, so that it is not heard as "-ty"
+"ˈeɪtiːn pɚsˈɛnt" = "ˌeɪtˈiːn pɚsˈɛnt"
+"nˈaɪntiːn pɚsˈɛnt" = "nˌaɪntˈiːn pɚsˈɛnt"
+"fˈɔːɹtiːn pɚsˈɛnt" = "fˌɔːɹtˈiːn pɚsˈɛnt"
